@@ -29,7 +29,7 @@ Hi! I'm Mufeeda.  This repository documents my cybersecurity learning journey
 
  ## Progress  - ✅ Course 4 – Tools of the Trade: Linux and SQL -
 
- ##Skills Learned
+ ## Skills Learned
  - OS Architecture
  - Documented process management
  - memory management
@@ -39,6 +39,37 @@ Hi! I'm Mufeeda.  This repository documents my cybersecurity learning journey
  - DBMS
  - SQL
  - CERTIFICATE - [https://coursera.org/share/707c2709799f3af98a7182ca2bb1e6d8]
+
+## Progress  - ✅ Course 5 – Assets, Threats, and Vulnerabilities-
+
+## Skills Learned
+- Understanding organizational assets
+- Identifying and classifying security risks
+- Understanding asset protection strategies
+- Applying NIST guidelines to cybersecurity risk management
+- CERTIFICATE -[https://coursera.org/share/53b332adb4d052350be0a4a720b67141]
+
+## Progress  - ✅ Course 6 – Sound the Alarm: Detection and Response-
+
+## Skills Learned
+- Understanding how security professionals detect threats
+- Identifying and verifying malicious activities
+- Understanding incident response procedures
+- Learning the steps involved in handling security incidents
+- Building foundational knowledge of incident response
+- CERTIFICATE -[https://coursera.org/share/b564ff79c63cfdd9afbc9a81d4307bd4]
+
+## Progress  - ✅ Course 7 – Automate Cybersecurity Tasks with Python -
+
+## Skills Learned
+- Understanding Python fundamentals
+- Working with different data types and variables
+- Using conditional statements to control program flow
+- Implementing loops for repetitive tasks
+- Understanding how Python supports cybersecurity tasks and automation
+- CERTIFICATE -[https://coursera.org/share/3759379838ffd03d82eaca7335ffe106]
+
+
  
 
  
