@@ -69,6 +69,10 @@ Hi! I'm Mufeeda.  This repository documents my cybersecurity learning journey
 - Understanding how Python supports cybersecurity tasks and automation
 - CERTIFICATE -[https://coursera.org/share/3759379838ffd03d82eaca7335ffe106]
 
+## Progress  - ✅ Course 8 –Put It to Work: Prepare for Cybersecurity Jobs-
+
+-CERTIFICATE - [https://coursera.org/share/b3ff029193d980caf7e9ef0da8675015]
+
 
  
 
