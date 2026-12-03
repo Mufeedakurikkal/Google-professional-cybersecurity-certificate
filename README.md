@@ -73,6 +73,10 @@ Hi! I'm Mufeeda.  This repository documents my cybersecurity learning journey
 
 -CERTIFICATE - [https://coursera.org/share/b3ff029193d980caf7e9ef0da8675015]
 
+## Progress  - ✅ Course 9 –Accelerate Your Job Search with AI-
+
+- CERTIFICATE -[https://coursera.org/share/12e9a1a312826229340147f72cc2c52c]
+
 
  
 
