@@ -78,6 +78,20 @@ Hi! I'm Mufeeda.  This repository documents my cybersecurity learning journey
 - CERTIFICATE -[https://coursera.org/share/12e9a1a312826229340147f72cc2c52c]
 
 
+## 🎓 Course Completion
+
+<badge>Completed</badge>
+
+**Google Cybersecurity Professional Certificate – Google (Coursera)**
+
+Successfully completed all 9 courses of the Google Cybersecurity Professional Certificate.
+
+This program covered cybersecurity fundamentals, network security, Linux, SQL, Python, SIEM tools, incident response, and security analysis.
+
+📜 [https://coursera.org/share/6da518be37c4b1bdd241d2922ce8f4ac]
+
+
+
  
 
  
